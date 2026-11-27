@@ -1,0 +1,8 @@
+===================================================================
+第三方開源套件與素材版權清單 (THIRD-PARTY-LICENSES.txt)
+===================================================================
+本專案（離線智能排課與調代課系統 v16.6-Final）採用 100% 原生標準 HTML5 / CSS3 / Vanilla JavaScript（ES6+）開發，具備以下供應鏈合規特性：
+
+1. 外部依賴套件：無（0 第三方函式庫）。所有 O(1) 雜湊排課引擎、CSV 解析/匯出器、DOM 渲染與狀態機均為專案原生獨立撰寫，無任何 GPL / AGPL / LGPL 傳染性授權污染風險。
+2. 字型規範：採用作業系統原生無襯線字型堆疊（system-ui, -apple-system, "Microsoft JhengHei", "Noto Sans TC", sans-serif），不依賴外部 CDN 字型檔。
+3. 網域與連線安全：HTML 標頭設定嚴格 `connect-src 'none'; font-src 'none'; object-src 'none';`，100% 排除任何外部伺服器與中國大陸（.cn）網域連線。
